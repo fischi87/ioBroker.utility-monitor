@@ -225,6 +225,7 @@
         "sensorSpikeThreshold": 500,
         "importType": "gas",
         "importMeter": "main",
+        "importFile": "",
         "importCsvContent": ""
     },
     "objects": [],

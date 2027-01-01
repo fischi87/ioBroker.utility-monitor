@@ -99,6 +99,14 @@ class UtilityMonitor extends utils.Adapter {
             native: {},
         });
 
+        // File storage (meta object) for the CSV import upload used by the
+        // jsonConfig fileSelector (objectID "utility-monitor.%INSTANCE%").
+        await this.setForeignObjectNotExistsAsync(this.namespace, {
+            type: 'meta',
+            common: { name: 'Uploaded files', type: 'meta.user' },
+            native: {},
+        });
+
         // Subscribe to billing period closure triggers
         this.subscribeStates('*.billing.closePeriod');
 
