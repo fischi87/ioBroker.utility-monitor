@@ -346,6 +346,47 @@
                     "lg": 4,
                     "xl": 3
                 },
+                "gasAbschlagCount": {
+                    "type": "number",
+                    "label": "Anzahl Abschläge pro Jahr",
+                    "help": "Wie viele Abschläge zahlst du pro Jahr? (z.B. 11, wenn ein Monat zahlungsfrei ist). Standard: 12.",
+                    "hidden": "!data.gasAktiv",
+                    "default": 12,
+                    "min": 1,
+                    "max": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "xs": 12,
+                    "lg": 4,
+                    "xl": 3
+                },
+                "gasAbschlagFirstMonth": {
+                    "type": "select",
+                    "label": "Monat des 1. Abschlags",
+                    "help": "In welchem Monat wird der erste Abschlag gezahlt? Standard: wie Vertragsbeginn.",
+                    "hidden": "!data.gasAktiv",
+                    "default": "",
+                    "options": [
+                        { "label": "Wie Vertragsbeginn", "value": "" },
+                        { "label": "Januar", "value": "1" },
+                        { "label": "Februar", "value": "2" },
+                        { "label": "März", "value": "3" },
+                        { "label": "April", "value": "4" },
+                        { "label": "Mai", "value": "5" },
+                        { "label": "Juni", "value": "6" },
+                        { "label": "Juli", "value": "7" },
+                        { "label": "August", "value": "8" },
+                        { "label": "September", "value": "9" },
+                        { "label": "Oktober", "value": "10" },
+                        { "label": "November", "value": "11" },
+                        { "label": "Dezember", "value": "12" }
+                    ],
+                    "sm": 12,
+                    "md": 6,
+                    "xs": 12,
+                    "lg": 4,
+                    "xl": 3
+                },
                 "_gasAdditionalMetersDivider": {
                     "type": "divider",
                     "hidden": "!data.gasAktiv"
@@ -469,6 +510,24 @@
                             "sort": false,
                             "width": "10%",
                             "default": "0"
+                        },
+                        {
+                            "type": "text",
+                            "title": "Anzahl Abschläge/Jahr",
+                            "attr": "abschlagCount",
+                            "filter": false,
+                            "sort": false,
+                            "width": "10%",
+                            "default": "12"
+                        },
+                        {
+                            "type": "text",
+                            "title": "1. Abschlag-Monat (1-12)",
+                            "attr": "abschlagFirstMonth",
+                            "filter": false,
+                            "sort": false,
+                            "width": "10%",
+                            "placeholder": "wie Start"
                         }
                     ]
                 }
@@ -682,6 +741,47 @@
                     "lg": 4,
                     "xl": 3
                 },
+                "wasserAbschlagCount": {
+                    "type": "number",
+                    "label": "Anzahl Abschläge pro Jahr",
+                    "help": "Wie viele Abschläge zahlst du pro Jahr? (z.B. 11, wenn ein Monat zahlungsfrei ist). Standard: 12.",
+                    "hidden": "!data.wasserAktiv",
+                    "default": 12,
+                    "min": 1,
+                    "max": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "xs": 12,
+                    "lg": 4,
+                    "xl": 3
+                },
+                "wasserAbschlagFirstMonth": {
+                    "type": "select",
+                    "label": "Monat des 1. Abschlags",
+                    "help": "In welchem Monat wird der erste Abschlag gezahlt? Standard: wie Vertragsbeginn.",
+                    "hidden": "!data.wasserAktiv",
+                    "default": "",
+                    "options": [
+                        { "label": "Wie Vertragsbeginn", "value": "" },
+                        { "label": "Januar", "value": "1" },
+                        { "label": "Februar", "value": "2" },
+                        { "label": "März", "value": "3" },
+                        { "label": "April", "value": "4" },
+                        { "label": "Mai", "value": "5" },
+                        { "label": "Juni", "value": "6" },
+                        { "label": "Juli", "value": "7" },
+                        { "label": "August", "value": "8" },
+                        { "label": "September", "value": "9" },
+                        { "label": "Oktober", "value": "10" },
+                        { "label": "November", "value": "11" },
+                        { "label": "Dezember", "value": "12" }
+                    ],
+                    "sm": 12,
+                    "md": 6,
+                    "xs": 12,
+                    "lg": 4,
+                    "xl": 3
+                },
                 "_wasserAdditionalMetersDivider": {
                     "type": "divider",
                     "hidden": "!data.wasserAktiv"
@@ -805,6 +905,24 @@
                             "sort": false,
                             "width": "10%",
                             "default": "0"
+                        },
+                        {
+                            "type": "text",
+                            "title": "Anzahl Abschläge/Jahr",
+                            "attr": "abschlagCount",
+                            "filter": false,
+                            "sort": false,
+                            "width": "10%",
+                            "default": "12"
+                        },
+                        {
+                            "type": "text",
+                            "title": "1. Abschlag-Monat (1-12)",
+                            "attr": "abschlagFirstMonth",
+                            "filter": false,
+                            "sort": false,
+                            "width": "10%",
+                            "placeholder": "wie Start"
                         }
                     ]
                 }
@@ -1112,6 +1230,47 @@
                     "lg": 4,
                     "xl": 3
                 },
+                "stromAbschlagCount": {
+                    "type": "number",
+                    "label": "Anzahl Abschläge pro Jahr",
+                    "help": "Wie viele Abschläge zahlst du pro Jahr? (z.B. 11, wenn ein Monat zahlungsfrei ist). Standard: 12.",
+                    "hidden": "!data.stromAktiv",
+                    "default": 12,
+                    "min": 1,
+                    "max": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "xs": 12,
+                    "lg": 4,
+                    "xl": 3
+                },
+                "stromAbschlagFirstMonth": {
+                    "type": "select",
+                    "label": "Monat des 1. Abschlags",
+                    "help": "In welchem Monat wird der erste Abschlag gezahlt? Standard: wie Vertragsbeginn.",
+                    "hidden": "!data.stromAktiv",
+                    "default": "",
+                    "options": [
+                        { "label": "Wie Vertragsbeginn", "value": "" },
+                        { "label": "Januar", "value": "1" },
+                        { "label": "Februar", "value": "2" },
+                        { "label": "März", "value": "3" },
+                        { "label": "April", "value": "4" },
+                        { "label": "Mai", "value": "5" },
+                        { "label": "Juni", "value": "6" },
+                        { "label": "Juli", "value": "7" },
+                        { "label": "August", "value": "8" },
+                        { "label": "September", "value": "9" },
+                        { "label": "Oktober", "value": "10" },
+                        { "label": "November", "value": "11" },
+                        { "label": "Dezember", "value": "12" }
+                    ],
+                    "sm": 12,
+                    "md": 6,
+                    "xs": 12,
+                    "lg": 4,
+                    "xl": 3
+                },
                 "_stromAdditionalMetersDivider": {
                     "type": "divider",
                     "hidden": "!data.stromAktiv"
@@ -1236,6 +1395,24 @@
                             "sort": false,
                             "width": "10%",
                             "default": "0"
+                        },
+                        {
+                            "type": "text",
+                            "title": "Anzahl Abschläge/Jahr",
+                            "attr": "abschlagCount",
+                            "filter": false,
+                            "sort": false,
+                            "width": "10%",
+                            "default": "12"
+                        },
+                        {
+                            "type": "text",
+                            "title": "1. Abschlag-Monat (1-12)",
+                            "attr": "abschlagFirstMonth",
+                            "filter": false,
+                            "sort": false,
+                            "width": "10%",
+                            "placeholder": "wie Start"
                         }
                     ]
                 }
