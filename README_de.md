@@ -361,6 +361,12 @@ Der Adapter setzt Zähler automatisch zurück:
 
 ## Changelog
 
+### 1.8.0 (2027-01-01)
+
+- **FEATURE:** ⚡ **Sensor-Einheit pro Zähler** - du kannst jetzt die Einheit des ausgewählten Datenpunkts wählen (z.B. **Wh** statt kWh oder **Liter** statt m³) für jeden Zähler. Der Wert wird automatisch in die interne Basiseinheit umgerechnet (Wh → kWh = ÷1000), sodass Datenpunkte, die in Wh zählen, keinen 1000-fach zu hohen Verbrauch mehr erzeugen. Standard bleibt die Basiseinheit → voll abwärtskompatibel.
+- **FEATURE:** 💶 **Konfigurierbare Abschläge** - stelle ein, **wie viele Abschläge du pro Jahr zahlst** (z.B. 11, wenn ein Monat zahlungsfrei ist) und den **Monat des ersten Abschlags** pro Zähler. Behebt den Fall, dass ein Lieferbeginn spät im Jahr einen Abschlag zu viel zählte (Start 1. Dez., erster Abschlag im Januar → zählt jetzt korrekt).
+- **FEATURE:** 📥 **CSV-Import überarbeitet** - CSV-Datei per Drag & Drop auf das neue Upload-Feld ziehen (kein Kopieren/Einfügen, kein separates Speichern nötig), das Import-Ergebnis wird nach `<typ>.<zähler>.lastImportResult` geschrieben (sichtbar auf Admin 8, wo der Button nur ein kleines ✓/✗ zeigt), und das **laufende Jahr wird jetzt mit importiert** (praktisch bei unterjähriger Installation). Das Einfügen des CSV-Texts funktioniert weiterhin als Fallback.
+
 ### 1.7.3 (2026-10-07)
 
 - **IMPROVEMENT:** 📥 **Klarere Rückmeldung beim CSV-Import** - der Import meldet jetzt, wie viele Datensätze in wie vielen Jahren archiviert wurden. Liegen alle Zeilen im aktuellen Jahr (das nicht in die History-States archiviert wird), wird ein deutlicher Hinweis angezeigt statt einem stillen „nichts passiert".

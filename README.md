@@ -362,6 +362,12 @@ The adapter resets the counters automatically:
 
 ## Changelog
 
+### 1.8.0 (2027-01-01)
+
+- **FEATURE:** ⚡ **Sensor unit per meter** - you can now choose the unit of the selected datapoint (e.g. **Wh** instead of kWh, or **liters** instead of m³) for every meter. The value is converted to the internal base unit automatically (Wh → kWh = ÷1000), so datapoints that count in Wh no longer produce 1000× too high consumption. Default stays the base unit → fully backwards compatible.
+- **FEATURE:** 💶 **Configurable installments (Abschläge)** - set **how many installments you pay per year** (e.g. 11 if one month is payment-free) and the **month of the first installment** per meter. Fixes the case where a supply start late in the year counted an extra installment (start 1 Dec, first installment in January → now counts correctly).
+- **FEATURE:** 📥 **CSV import reworked** - drag & drop a `.csv` file onto the new upload field (no copy/paste, no separate save needed), the import result is written to `<type>.<meter>.lastImportResult` (visible on Admin 8, where the button only shows a tiny ✓/✗), and the **current year is now imported too** (useful for mid-year installations). Pasting the CSV text still works as a fallback.
+
 ### 1.7.3 (2026-10-07)
 
 - **IMPROVEMENT:** 📥 **Clearer CSV import feedback** - the import now reports how many records were archived and in how many years. If all rows belong to the current year (which is not archived into the history states), a clear note is shown instead of a silent "nothing happened".
